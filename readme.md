@@ -9,7 +9,7 @@ This project looks at data from 41,176 bank customers. The bank made phone calls
 ## Data Cleaning
 - Removed 12 duplicate rows.
 - Fixed the pdays column. The number 999 meant the customer was never called before. I made a new column called previously_contacted to track this.
-- Checked the unknown categories. I kept them because some unknown values showed a clear pattern in the data.
+- Checked the unknown categories. I kept them because some unknown values showed a clear pattern in the data.   
 
 ## Key Findings
 1. The Age U-Curve. Middle-aged customers between 30 and 49 have the lowest conversion rate at under 10 percent. Seniors over 60 have a huge spike and convert at over 40 percent.
